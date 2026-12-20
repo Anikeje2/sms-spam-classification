@@ -110,7 +110,5 @@ The evaluation results depend on the dataset and experimental setup. The observe
 
 Further work could include hyperparameter optimisation, external validation, and deployment through a web application.
 
-## 10. Author
 
-Machine Learning and Data Science Project
 
