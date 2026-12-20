@@ -76,7 +76,7 @@ sms-spam-classification/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Anikeje2/sms-spam-classification.git
 ```
 
 Navigate into the project directory:
